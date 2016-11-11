@@ -9,6 +9,11 @@ See more details:
 * [GitHub](https://github.com/franca/franca)
 
 # CommonAPI
+IPC Common API is a C++ abstraction framework for Interprocess Communication (IPC). It is supposed to be neutral to IPC implementations and therefore can be used with any kind of IPC mechanism if a middleware specific IPC Common API binding is provided. Franca IDL is used to definition of your interfaces.
+CommonAPI consist of two parts:
+* [Tools for generation C++ source code](https://github.com/GENIVI/capicxx-core-tools)
+* [C++ Runtime library](https://github.com/GENIVI/capicxx-core-runtime)
+You have to use the equal versions of tools and library.
 
 # SOME/IP
 
