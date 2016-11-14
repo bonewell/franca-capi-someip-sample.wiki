@@ -13,11 +13,13 @@ cd build
 cmake ..
 make
 ```
+
 In order to build of documentation:
 ```Shell
 sudo apt-get install asciidoc source-highlight doxygen graphviz
 make doc
 ```
+
 # CommonAPI
 This is short manual to build CommonAPI on Ubuntu 14.04. For more details see CommonAPI documentations.
 
@@ -36,6 +38,7 @@ In order to build of documentation:
 ```Shell
 make doc
 ```
+
 Build of tools for generation C++ source code
 ```Shell
 sudo apt-get install maven
@@ -48,5 +51,44 @@ mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
 
 In order to build of documentation:
 ```Shell
-
+cd capicxx-core-tools/docx
+make ug_html spec_html
 ```
+
+The documentation is located in capicxx-core-tools/doc
+
+# CommonAPI-SomeIP
+This is short manual to build CommonAPI-SomeIP on Ubuntu 14.04. For more details see CommonAPI-SomeIP documentations.
+
+Build of C++ runtime labrary
+```Shell
+git clone https://github.com/GENIVI/capicxx-someip-runtime.git
+cd capicxx-someip-runtime
+git checkout -b release/3.1.9 3.1.9
+mkdir build
+cd build
+cmake ..
+make
+```
+
+In order to build of documentation:
+```Shell
+make doc
+```
+
+Build of tools for generation C++ source code
+```Shell
+git clone https://github.com/GENIVI/capicxx-someip-tools.git
+cd capicxx-someip-tools
+git checkout -b release/3.1.9 3.1.9
+cd org.genivi.commonapi.someip.releng
+mvn -Dtarget.id=org.genivi.commonapi.someip.target clean verify
+```
+
+In order to build of documentation:
+```Shell
+cd capicxx-someip-tools/docx
+make ug_html spec_html
+```
+
+The documentation is located in capicxx-someip-tools/doc
