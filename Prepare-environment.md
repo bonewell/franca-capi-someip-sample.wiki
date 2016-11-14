@@ -91,3 +91,6 @@ make ug_html
 ```
 
 The documentation is located in capicxx-someip-tools/doc
+
+# Franca IDL
+You don't need anything for this :)
