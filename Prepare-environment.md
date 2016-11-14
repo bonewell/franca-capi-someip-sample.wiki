@@ -84,13 +84,16 @@ cd org.genivi.commonapi.someip.releng
 mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
 ```
 
+
+Generator is located in `capicxx-someip-tools/org.genivi.commonapi.someip.cli.product/target/products`
+
 In order to build of documentation:
 ```Shell
 cd capicxx-someip-tools/docx
 make ug_html
 ```
 
-The documentation is located in capicxx-someip-tools/doc
+The documentation is located in `capicxx-someip-tools/doc`
 
 # Franca IDL
 You don't need anything for this :)
