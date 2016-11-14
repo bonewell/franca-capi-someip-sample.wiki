@@ -49,13 +49,15 @@ cd org.genivi.commonapi.core.releng
 mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
 ```
 
+Generator is located in `capicxx-core-tools/org.genivi.commonapi.core.cli.product/target/products`
+
 In order to build of documentation:
 ```Shell
 cd capicxx-core-tools/docx
 make ug_html spec_html
 ```
 
-The documentation is located in capicxx-core-tools/doc
+The documentation is located in `capicxx-core-tools/doc`
 
 # CommonAPI-SomeIP
 This is short manual to build CommonAPI-SomeIP on Ubuntu 14.04. For more details see CommonAPI-SomeIP documentations.
