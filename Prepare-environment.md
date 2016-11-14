@@ -87,7 +87,7 @@ mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.g
 In order to build of documentation:
 ```Shell
 cd capicxx-someip-tools/docx
-make ug_html spec_html
+make ug_html
 ```
 
 The documentation is located in capicxx-someip-tools/doc
