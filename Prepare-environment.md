@@ -8,6 +8,7 @@ This is short manual to build vsomeip on Ubuntu 14.04. For more details see vsom
 sudo apt-get install libboost-system1.55-dev libboost-thread1.55-dev libboost-log1.55-dev
 git clone https://github.com/GENIVI/vsomeip.git
 cd vsomeip
+git checkout -b release/2.5.0 2.5.0
 mkdir build
 cd build
 cmake ..
@@ -21,3 +22,17 @@ make doc
 ```
 # CommonAPI
 This is short manual to build CommonAPI on Ubuntu 14.04. For more details see CommonAPI documentations.
+
+Build of C++ runtime labrary
+```Shell
+git clone https://github.com/GENIVI/capicxx-core-runtime.git
+cd capicxx-core-runtime
+git checkout -b release/3.1.9 3.1.9
+mkdir build
+cd build
+cmake ..
+make
+make doc
+```
+
+Build of tools
