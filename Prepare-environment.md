@@ -99,4 +99,4 @@ The documentation is located in `capicxx-someip-tools/doc`
 You don't need anything for this :)
 
 # Next step
-* [Develop application](wiki/Develop-application)
+* [Develop application](Develop-application)
