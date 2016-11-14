@@ -10,8 +10,9 @@ cd vsomeip
 git checkout -b release/2.5.0 2.5.0
 mkdir build
 cd build
-cmake ..
+cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
+make install
 ```
 
 In order to build of documentation:
@@ -66,16 +67,11 @@ Build of C++ runtime labrary
 ```Shell
 git clone https://github.com/GENIVI/capicxx-someip-runtime.git
 cd capicxx-someip-runtime
-git checkout -b release/3.1.9 3.1.9
+git checkout -b release/3.1.9 3.1.9.1
 mkdir build
 cd build
 cmake ..
 make
-```
-
-In order to build of documentation:
-```Shell
-make doc
 ```
 
 Build of tools for generation C++ source code
@@ -85,7 +81,7 @@ git clone https://github.com/GENIVI/capicxx-someip-tools.git
 cd capicxx-someip-tools
 git checkout -b release/3.1.9 3.1.9
 cd org.genivi.commonapi.someip.releng
-mvn -Dtarget.id=org.genivi.commonapi.someip.target clean verify
+mvn clean verify -DCOREPATH=path_to/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
 ```
 
 In order to build of documentation:
