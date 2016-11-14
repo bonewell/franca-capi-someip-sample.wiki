@@ -3,7 +3,6 @@ The Transmission Control Protocol should be supported your operation system. Usu
 
 # vsomeip
 This is short manual to build vsomeip on Ubuntu 14.04. For more details see vsomeip documentations.
-
 ```Shell
 sudo apt-get install libboost-system1.55-dev libboost-thread1.55-dev libboost-log1.55-dev
 git clone https://github.com/GENIVI/vsomeip.git
@@ -15,7 +14,6 @@ cmake ..
 make
 ```
 In order to build of documentation:
-
 ```Shell
 sudo apt-get install asciidoc source-highlight doxygen graphviz
 make doc
@@ -34,5 +32,7 @@ cmake ..
 make
 make doc
 ```
+Build of tools for generation C++ source code
+```Shell
 
-Build of tools
+```
