@@ -78,6 +78,7 @@ make doc
 
 Build of tools for generation C++ source code
 ```Shell
+sudo apt-get install maven
 git clone https://github.com/GENIVI/capicxx-someip-tools.git
 cd capicxx-someip-tools
 git checkout -b release/3.1.9 3.1.9
