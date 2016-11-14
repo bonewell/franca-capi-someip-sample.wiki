@@ -50,3 +50,4 @@ See more details:
 # Next steps
 * [Prepare environment](wiki/Prepare-environment)
 * [Develop application](wiki/Develop-application)
+* [Configure and run](wiki/Configure-and-run)
