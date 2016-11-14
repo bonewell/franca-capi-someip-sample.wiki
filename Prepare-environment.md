@@ -30,6 +30,10 @@ mkdir build
 cd build
 cmake ..
 make
+```
+
+In order to build of documentation:
+```Shell
 make doc
 ```
 Build of tools for generation C++ source code
@@ -40,4 +44,9 @@ cd capicxx-core-tools
 git checkout -b release/3.1.9 3.1.9.1
 cd org.genivi.commonapi.core.releng
 mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
+```
+
+In order to build of documentation:
+```Shell
+
 ```
