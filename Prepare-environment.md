@@ -81,7 +81,7 @@ git clone https://github.com/GENIVI/capicxx-someip-tools.git
 cd capicxx-someip-tools
 git checkout -b release/3.1.9 3.1.9
 cd org.genivi.commonapi.someip.releng
-mvn clean verify -DCOREPATH=path_to/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
+mvn clean verify -DCOREPATH=/full/path/to/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
 ```
 
 In order to build of documentation:
