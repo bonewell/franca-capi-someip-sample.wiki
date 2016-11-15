@@ -82,3 +82,15 @@ In order to your application will be properly configured you have to specify con
 export VSOMEIP_CONFIGURATION=../config/vsomeip-service.json
 export COMMONAPI_CONFIG=../config/commonapi.ini
 ```
+
+Now you can run your applications. It is good to use vsomeip daemon for routing.
+** run vsomeipd
+** run service
+** run client on another host
+
+You might look at simple scripts for a better understanding:
+* [vsomeipd.sh](https://github.com/bonewell/franca-capi-someip-sample/blob/master/scripts/vsomeipd.sh)
+* [service.sh](https://github.com/bonewell/franca-capi-someip-sample/blob/master/scripts/service.sh)
+* [client.sh](https://github.com/bonewell/franca-capi-someip-sample/blob/master/scripts/client.sh)
+
+I hope this article is useful and understandable :)
