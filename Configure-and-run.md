@@ -61,3 +61,24 @@ By default service discovery uses 224.0.0.0 range of IP addresses. So you have t
 ```Shell
 sudo route add -net 224.0.0.0/4 dev eth0
 ```
+
+# Run
+In order to your applications be able to find all libraries you have to set up `LD_LIBRARY_PATH` variable.
+Full list libraries:
+* libCommonAPI.so
+* libCommonAPI-SomeIP.so
+* libvsomeip.so
+* libvsomeip-sd.so
+* libvsomeip-cfg.so
+* your shared libraries (libML.so for [sample](https://github.com/bonewell/franca-capi-someip-sample))
+
+In order to your application will be recognized by vsomeip you have to set up name
+```Shell
+export VSOMEIP_APPLICATION_NAME=service-sample
+```
+
+In order to your application will be properly configured you have to specify configuration files:
+```Shell
+export VSOMEIP_CONFIGURATION=../config/vsomeip-service.json
+export COMMONAPI_CONFIG=../config/commonapi.ini
+```
