@@ -84,9 +84,9 @@ export COMMONAPI_CONFIG=../config/commonapi.ini
 ```
 
 Now you can run your applications. It is good to use vsomeip daemon for routing.
-** run vsomeipd
-** run service
-** run client on another host
+* run vsomeipd
+* run service
+* run client on another host
 
 You might look at simple scripts for a better understanding:
 * [vsomeipd.sh](https://github.com/bonewell/franca-capi-someip-sample/blob/master/scripts/vsomeipd.sh)
