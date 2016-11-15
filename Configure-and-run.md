@@ -1,7 +1,7 @@
 # CommonAPI
 The main concept is CommonAPI address which has format `<domain>:<interface>:<instance>`
 
-Usual you will use domain and instance to invoke creating proxy or stub. Interface is defined by generator, for example see src-gen/v1/ford/rnd/ML.hpp in build directory [sample](https://github.com/bonewell/franca-capi-someip-sample)
+Usually you will use domain and instance to invoke creating proxy or stub. Interface is defined by generator, for example see src-gen/v1/ford/rnd/ML.hpp in build directory [sample](https://github.com/bonewell/franca-capi-someip-sample)
 
 When you invoke proxy or stub CommonAPI loads your shared library according configuration file [commonapi.ini](https://github.com/bonewell/franca-capi-someip-sample/blob/master/config/commonapi.ini)
 ```INI
