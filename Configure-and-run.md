@@ -57,3 +57,7 @@ Use service discovery for simple configuration:
     "enable" : "true"
 }
 ```
+By default service discovery uses 224.0.0.0 range of IP addresses. So you have to set up route on your both hosts with command like:
+```Shell
+sudo route add -net 224.0.0.0/4 dev eth0
+```
