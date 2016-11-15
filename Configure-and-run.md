@@ -16,3 +16,44 @@ binding=someip
 ```
 
 # vsomeip
+In order to your applications work on TCP you have to prepare proper deployment files (*.fdepl) See [specification](https://github.com/GENIVI/capicxx-someip-tools/blob/master/org.genivi.commonapi.someip/deployment/CommonAPI-SOMEIP_deployment_spec.fdepl) for SOME/IP.
+For example [ML.fdepl](https://github.com/bonewell/franca-capi-someip-sample/blob/master/fidl/ML.fdepl):
+```Java
+method sayHello {
+    SomeIpMethodID = 32000
+    SomeIpReliable = true
+}
+```
+
+Also you have to provide configure files for service and client sides.
+
+Example for service side is [vsomeip-service.json](https://github.com/bonewell/franca-capi-someip-sample/blob/master/config/vsomeip-service.json)
+```JSON
+"services" :
+[
+    {
+        "service" : "0x1234",
+        "instance" : "0x5678",
+        "reliable" : { "port" : "31000", "enable-magic-cookies" : "false" }
+    }
+],
+```
+
+Example for client side is [vsomeip-client.json](https://github.com/bonewell/franca-capi-someip-sample/blob/master/config/vsomeip-client.json)
+```JSON
+"clients" :
+[
+    {
+        "service" : "0x1234",
+        "instance" : "0x5678"
+    }
+],
+```
+
+Use service discovery for simple configuration:
+```JSON
+"service-discovery" :
+{
+    "enable" : "true"
+}
+```
