@@ -28,7 +28,7 @@ Build of C++ runtime labrary
 ```Shell
 git clone https://github.com/GENIVI/capicxx-core-runtime.git
 cd capicxx-core-runtime
-git checkout -b release/3.1.9 3.1.9
+git checkout -b release/3.1.10 3.1.10
 mkdir build
 cd build
 cmake ..
@@ -45,7 +45,7 @@ Build of tools for generation C++ source code
 sudo apt-get install maven
 git clone https://github.com/GENIVI/capicxx-core-tools.git
 cd capicxx-core-tools
-git checkout -b release/3.1.9 3.1.9.1
+git checkout -b release/3.1.10 3.1.10.2
 cd org.genivi.commonapi.core.releng
 mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
 ```
@@ -67,7 +67,7 @@ Build of C++ runtime labrary
 ```Shell
 git clone https://github.com/GENIVI/capicxx-someip-runtime.git
 cd capicxx-someip-runtime
-git checkout -b release/3.1.9 3.1.9.1
+git checkout -b release/3.1.10 3.1.10
 mkdir build
 cd build
 cmake ..
@@ -79,7 +79,7 @@ Build of tools for generation C++ source code
 sudo apt-get install maven
 git clone https://github.com/GENIVI/capicxx-someip-tools.git
 cd capicxx-someip-tools
-git checkout -b release/3.1.9 3.1.9
+git checkout -b release/3.1.10 3.1.10
 cd org.genivi.commonapi.someip.releng
 mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
 ```
