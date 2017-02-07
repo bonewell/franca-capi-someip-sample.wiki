@@ -51,3 +51,4 @@ See more details:
 * [Prepare environment](wiki/Prepare-environment)
 * [Develop application](wiki/Develop-application)
 * [Configure and run](wiki/Configure-and-run)
+* [FAQ](wiki/FAQ)
