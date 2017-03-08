@@ -30,3 +30,9 @@ Copy extracted files:
 cp -rv host <QNX_SDP>
 cp -rv target <QNX_SDP>
 ```
+
+Update default version of GCC:
+```Shell
+vi ${QNX_HOST}/etc/qcc/gcc/default
+```
+Change 4.7.3 to 4.9.3
