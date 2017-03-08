@@ -36,3 +36,8 @@ Update default version of GCC:
 vi ${QNX_HOST}/etc/qcc/gcc/default
 ```
 Change 4.7.3 to 4.9.3
+
+Install 32bit libraries
+```Shell
+sudo apt-get install lib32stdc++6
+```
