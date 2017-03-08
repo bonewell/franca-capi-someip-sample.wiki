@@ -12,7 +12,10 @@ sudo apt-get install libboost-system1.55-dev libboost-thread1.55-dev libboost-lo
 ```
 
 Build for QNX 6.6
-In the first [update QNX SDP](FAQ#2-how-update-qnx-66-sdp)
+In the first [update QNX 6.6 SDP](FAQ#2-how-update-qnx-66-sdp)
+In the second dowload [Boost](https://netix.dl.sourceforge.net/project/boost/boost/1.63.0/boost_1_63_0.tar.gz)
+```Shell
+```
 
 # vsomeip
 This is short manual to build vsomeip on Ubuntu 14.04. For more details see vsomeip documentations.
