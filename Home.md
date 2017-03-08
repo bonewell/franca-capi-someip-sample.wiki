@@ -41,6 +41,10 @@ CommonAPI-SomeIP consist of two parts:
 
 You have to use the equal versions of tools and library. You have to use the equal versions of CommonAPI and CommonAPI-SomeIP.
 
+# boost
+[Boost](http://www.boost.org)
+vsomeip depends on this
+
 # TCP
 The Transmission Control Protocol (TCP) is one of the main protocols of the Internet protocol suite. It is used by vsomeip for communication between hosts.
 
