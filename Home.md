@@ -42,7 +42,7 @@ CommonAPI-SomeIP consist of two parts:
 You have to use the equal versions of tools and library. You have to use the equal versions of CommonAPI and CommonAPI-SomeIP.
 
 # boost
-[Boost](http://www.boost.org)
+* [Boost](http://www.boost.org)
 
 vsomeip depends on this
 
