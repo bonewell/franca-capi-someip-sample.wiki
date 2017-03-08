@@ -17,4 +17,4 @@ java -version
 #2. How update QNX 6.6 SDP
 Download (You need to register to the QNX community portal):
 * [GCC 4.9](http://community.qnx.com/sf/frs/do/downloadFile/projects.toolchain/frs.gcc.gcc_4_9/frs122422?dl=1)
-* [Binutils](http://community.qnx.com/sf/frs/do/downloadFile/projects.toolchain/frs.binutils.binutils_2_25/frs121612?dl=1)
+* [Binutils 2.25](http://community.qnx.com/sf/frs/do/downloadFile/projects.toolchain/frs.binutils.binutils_2_25/frs121612?dl=1)
