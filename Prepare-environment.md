@@ -1,6 +1,12 @@
 # TCP
 The Transmission Control Protocol should be supported your operation system. Usually you don't have to worry about TCP.
 
+# boost
+Install on Ubuntu 16.04
+```Shell
+sudo apt install libboost-all-dev
+```
+
 # vsomeip
 This is short manual to build vsomeip on Ubuntu 14.04. For more details see vsomeip documentations.
 ```Shell
