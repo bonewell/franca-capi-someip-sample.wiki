@@ -2,7 +2,7 @@
 The Transmission Control Protocol should be supported your operation system. Usually you don't have to worry about TCP.
 
 # boost
-Install on Ubuntu 16.04
+Install on Ubuntu 14.04
 ```Shell
 sudo apt install libboost-all-dev
 ```
