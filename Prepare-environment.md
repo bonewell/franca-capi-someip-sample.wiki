@@ -14,13 +14,14 @@ sudo apt-get install libboost-system1.55-dev libboost-thread1.55-dev libboost-lo
 Build for QNX 6.6
 
 1. Update [QNX 6.6 SDP](FAQ#2-how-update-qnx-66-sdp)
-2. Download [Boost](https://netix.dl.sourceforge.net/project/boost/boost/1.63.0/boost_1_63_0.tar.gz)
+2. Download [Boost](https://netix.dl.sourceforge.net/project/boost/boost/1.55.0/boost_1_55_0.tar.gz)
 
 ```Shell
-tar -xvf boost_1_63_0.tar.gz
-cd boost_1_63_0
+tar -xvf boost_1_55_0.tar.gz
+cd boost_1_55_0
 . <QNX_SDP>/qnx660-env.sh
 ./bootstrap.sh
+./b2 toolset=qcc cxxflags="-Vgcc_ntox86_gpp" target-os=qnxnto
 ```
 
 # vsomeip
