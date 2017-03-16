@@ -35,7 +35,7 @@ cd capicxx-core-runtime
 git checkout -b release/3.1.11 3.1.11
 ```
 Apply patch:
-```diff
+```
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index 5749fef..1627481 100644
 --- a/CMakeLists.txt
