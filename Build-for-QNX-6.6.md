@@ -29,6 +29,7 @@ make install
 ```
 
 # CommonAPI
+Build of C++ runtime labrary
 ```Shell
 git clone https://github.com/GENIVI/capicxx-core-runtime.git
 cd capicxx-core-runtime
@@ -42,7 +43,7 @@ make install
 ```
 
 Build of tools for generation C++ source code
-
+```Shell
 sudo apt-get install maven
 git clone https://github.com/GENIVI/capicxx-core-tools.git
 cd capicxx-core-tools
