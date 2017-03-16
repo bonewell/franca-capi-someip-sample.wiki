@@ -59,36 +59,13 @@ index 5749fef..9d84d4d 100644
  
  set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -DCOMMONAPI_LOGLEVEL=COMMONAPI_LOGLEVEL_${MAX_LOG_LEVEL}")
 ```
+
+```Shell
 mkdir build
 cd build
-cmake ..
+cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
 ```
-
-In order to build of documentation:
-```Shell
-make doc
-```
-
-Build of tools for generation C++ source code
-```Shell
-sudo apt-get install maven
-git clone https://github.com/GENIVI/capicxx-core-tools.git
-cd capicxx-core-tools
-git checkout -b release/3.1.11 3.1.11
-cd org.genivi.commonapi.core.releng
-mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
-```
-
-Generator is located in `capicxx-core-tools/org.genivi.commonapi.core.cli.product/target/products`
-
-In order to build of documentation:
-```Shell
-cd capicxx-core-tools/docx
-make ug_html spec_html
-```
-
-The documentation is located in `capicxx-core-tools/doc`
 
 # CommonAPI-SomeIP
 This is short manual to build CommonAPI-SomeIP on Ubuntu 14.04. For more details see CommonAPI-SomeIP documentations.
