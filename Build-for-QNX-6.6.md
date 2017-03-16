@@ -65,6 +65,7 @@ mkdir build
 cd build
 cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
+make install
 ```
 
 # CommonAPI-SomeIP
@@ -208,6 +209,7 @@ mkdir build
 cd build
 cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
+make install
 ```
 
 # Franca IDL
