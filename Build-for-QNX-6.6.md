@@ -68,9 +68,6 @@ make
 ```
 
 # CommonAPI-SomeIP
-This is short manual to build CommonAPI-SomeIP on Ubuntu 14.04. For more details see CommonAPI-SomeIP documentations.
-
-Build of C++ runtime labrary
 ```Shell
 git clone https://github.com/GENIVI/capicxx-someip-runtime.git
 cd capicxx-someip-runtime
@@ -80,27 +77,6 @@ cd build
 cmake ..
 make
 ```
-
-Build of tools for generation C++ source code
-```Shell
-sudo apt-get install maven
-git clone https://github.com/GENIVI/capicxx-someip-tools.git
-cd capicxx-someip-tools
-git checkout -b release/3.1.11 3.1.11
-cd org.genivi.commonapi.someip.releng
-mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
-```
-
-
-Generator is located in `capicxx-someip-tools/org.genivi.commonapi.someip.cli.product/target/products`
-
-In order to build of documentation:
-```Shell
-cd capicxx-someip-tools/docx
-make ug_html
-```
-
-The documentation is located in `capicxx-someip-tools/doc`
 
 # Franca IDL
 You don't need anything for this :)
