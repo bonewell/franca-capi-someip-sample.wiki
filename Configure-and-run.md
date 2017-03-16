@@ -98,5 +98,5 @@ In order to build and run [sample](https://github.com/bonewell/franca-capi-somei
 I hope this article is useful and understandable :)
 
 # Next steps
-* [Build for QNX 6.6](wiki/Build-for-QNX-6.6)
-* [FAQ](wiki/FAQ)
+* [Build for QNX 6.6](Build-for-QNX-6.6)
+* [FAQ](FAQ)
