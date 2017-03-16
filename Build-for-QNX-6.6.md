@@ -72,7 +72,7 @@ make install
 ```Shell
 git clone https://github.com/GENIVI/capicxx-someip-runtime.git
 cd capicxx-someip-runtime
-git checkout -b release/3.1.11 3.1.11.1
+git checkout -b release/3.1.10 3.1.10.4
 ```
 Apply patch, for this save next diff to file and run ```git apply <file_name>```
 ```
