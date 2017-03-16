@@ -74,7 +74,7 @@ cd capicxx-someip-runtime
 git checkout -b release/3.1.11 3.1.11.1
 mkdir build
 cd build
-cmake ..
+cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
 ```
 
