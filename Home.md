@@ -56,5 +56,5 @@ See more details:
 * [Prepare environment](wiki/Prepare-environment)
 * [Develop application](wiki/Develop-application)
 * [Configure and run](wiki/Configure-and-run)
-* [Build for QNX 6.6](wiki/Build-for-qnx-6.6)
+* [Build for QNX 6.6](wiki/Build-for-QNX-6.6)
 * [FAQ](wiki/FAQ)
