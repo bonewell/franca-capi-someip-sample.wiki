@@ -54,7 +54,6 @@ mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
 
 # CommonAPI-SomeIP
 Build of C++ runtime labrary
-
 ```Shell
 git clone https://github.com/GENIVI/capicxx-someip-runtime.git
 cd capicxx-someip-runtime
@@ -68,7 +67,7 @@ make install
 ```
 
 Build of tools for generation C++ source code
-
+```Shell
 sudo apt-get install maven
 git clone https://github.com/GENIVI/capicxx-someip-tools.git
 cd capicxx-someip-tools
