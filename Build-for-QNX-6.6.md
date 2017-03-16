@@ -34,7 +34,7 @@ git clone https://github.com/GENIVI/capicxx-core-runtime.git
 cd capicxx-core-runtime
 git checkout -b release/3.1.11 3.1.11
 ```
-Apply patch:
+Apply patch, for this save next diff to file and run ```git apply <file_name>```
 ```
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index 5749fef..9d84d4d 100644
