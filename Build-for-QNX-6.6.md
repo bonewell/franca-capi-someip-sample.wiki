@@ -30,9 +30,34 @@ make install
 
 # CommonAPI
 ```Shell
-git clone https://github.com/bonewell/capicxx-core-runtime.git
+git clone https://github.com/GENIVI/capicxx-core-runtime.git
 cd capicxx-core-runtime
 git checkout -b release/3.1.11 3.1.11
+```
+Apply patch:
+```diff
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 5749fef..1627481 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -7,6 +7,7 @@ cmake_minimum_required (VERSION 2.8.12)
+ 
+ PROJECT(libcommonapi)
+ 
++set( CMAKE_CXX_STANDARD 11)
+ # version of CommonAPI
+ SET( LIBCOMMONAPI_MAJOR_VERSION 3 )
+ SET( LIBCOMMONAPI_MINOR_VERSION 1 )
+@@ -98,7 +99,7 @@ IF(MSVC)
+     add_definitions(-DCOMMONAPI_INTERNAL_COMPILATION -DCOMMONAPI_DLL_COMPILATION)
+     add_compile_options(/EHsc /wd4996)
+ ELSE ()
+-    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++0x -Wall -Wextra -Wformat -Wformat-security -Wconversion -fexceptions -fstrict-aliasing -fstack-protector -fasynchronous-unwind-tables -fno-omit-frame-pointer -Werror -DCOMMONAPI_INTERNAL_COMPILATION")
++    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -Wformat -Wformat-security -Wconversion -fexceptions -fstrict-aliasing -fstack-protector -fasynchronous-unwind-tables -fno-omit-frame-pointer -Werror -DCOMMONAPI_INTERNAL_COMPILATION")
+ ENDIF(MSVC)
+ 
+ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -DCOMMONAPI_LOGLEVEL=COMMONAPI_LOGLEVEL_${MAX_LOG_LEVEL}")
+```
 mkdir build
 cd build
 cmake ..
