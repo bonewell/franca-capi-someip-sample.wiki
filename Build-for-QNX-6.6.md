@@ -18,28 +18,19 @@ cd boost_1_55_0
 
 # vsomeip
 ```Shell
-git clone https://github.com/GENIVI/vsomeip.git
+git clone https://github.com/bonewell/vsomeip.git
 cd vsomeip
-git checkout -b release/2.6.1 2.6.1
+git checkout -b release/qnx660/2.5.2
 mkdir build
 cd build
-cmake -DCMAKE_INSTALL_PREFIX=. ..
+cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
 make install
 ```
 
-In order to build of documentation:
-```Shell
-sudo apt-get install asciidoc source-highlight doxygen graphviz
-make doc
-```
-
 # CommonAPI
-This is short manual to build CommonAPI on Ubuntu 14.04. For more details see CommonAPI documentations.
-
-Build of C++ runtime labrary
 ```Shell
-git clone https://github.com/GENIVI/capicxx-core-runtime.git
+git clone https://github.com/bonewell/capicxx-core-runtime.git
 cd capicxx-core-runtime
 git checkout -b release/3.1.11 3.1.11
 mkdir build
