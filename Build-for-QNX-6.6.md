@@ -50,7 +50,7 @@ cd capicxx-core-tools
 git checkout -b release/3.1.10 3.1.10.2
 cd org.genivi.commonapi.core.releng
 mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
-
+```
 
 # CommonAPI-SomeIP
 ```Shell
