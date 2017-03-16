@@ -32,7 +32,7 @@ make install
 ```Shell
 git clone https://github.com/GENIVI/capicxx-core-runtime.git
 cd capicxx-core-runtime
-git checkout -b release/3.1.11 3.1.11
+git checkout -b release/3.1.10 3.1.10.1
 ```
 Apply patch, for this save next diff to file and run ```git apply <file_name>```
 ```
