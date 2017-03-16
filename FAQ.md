@@ -37,6 +37,11 @@ vi ${QNX_HOST}/etc/qcc/gcc/default
 ```
 Change 4.7.3 to 4.9.3
 
+Add symlink:
+```Shell
+ln -s ${QNX_TARGET}/lib/gcc/4.9.3/libcpp.so ${QNX_TARGET}/lib/gcc/4.9.3/libc++.so
+```
+
 Install 32bit libraries
 ```Shell
 sudo apt-get install lib32stdc++6
