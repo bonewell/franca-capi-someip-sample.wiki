@@ -21,7 +21,7 @@ tar -xvf boost_1_55_0.tar.gz
 cd boost_1_55_0
 . <QNX_SDP>/qnx660-env.sh
 ./bootstrap.sh
-./b2 install toolset=qcc cxxflags="-Vgcc_ntox86_gpp" target-os=qnxnto --prefix=${QNX_TARGET}/usr
+./b2 install link=shared toolset=qcc cxxflags="-Vgcc_ntox86_gpp" target-os=qnxnto --prefix=${QNX_TARGET}/usr
 ```
 
 # vsomeip
