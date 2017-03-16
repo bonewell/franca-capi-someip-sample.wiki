@@ -67,6 +67,16 @@ make
 make install
 ```
 
+Build of tools for generation C++ source code
+
+sudo apt-get install maven
+git clone https://github.com/GENIVI/capicxx-someip-tools.git
+cd capicxx-someip-tools
+git checkout -b release/3.1.10 3.1.10
+cd org.genivi.commonapi.someip.releng
+mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
+```
+
 # Franca IDL
 You don't need anything for this :)
 
