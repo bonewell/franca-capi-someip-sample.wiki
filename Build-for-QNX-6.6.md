@@ -37,18 +37,19 @@ git checkout -b release/3.1.11 3.1.11
 Apply patch:
 ```
 diff --git a/CMakeLists.txt b/CMakeLists.txt
-index 5749fef..1627481 100644
+index 5749fef..9d84d4d 100644
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -7,6 +7,7 @@ cmake_minimum_required (VERSION 2.8.12)
+@@ -6,7 +6,7 @@
+ cmake_minimum_required (VERSION 2.8.12)
  
  PROJECT(libcommonapi)
- 
-+set( CMAKE_CXX_STANDARD 11)
+-
++set(CMAKE_CXX_STANDARD 11)
  # version of CommonAPI
  SET( LIBCOMMONAPI_MAJOR_VERSION 3 )
  SET( LIBCOMMONAPI_MINOR_VERSION 1 )
-@@ -98,7 +99,7 @@ IF(MSVC)
+@@ -98,7 +98,7 @@ IF(MSVC)
      add_definitions(-DCOMMONAPI_INTERNAL_COMPILATION -DCOMMONAPI_DLL_COMPILATION)
      add_compile_options(/EHsc /wd4996)
  ELSE ()
