@@ -16,10 +16,10 @@ cd boost_1_55_0
 ```Shell
 git clone https://github.com/bonewell/vsomeip.git
 cd vsomeip
-git checkout -b release/qnx660/2.5.2
+git checkout -b release/qnx700/2.5.2
 mkdir build
 cd build
-cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
+cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_7.0.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
 make install
 ```
