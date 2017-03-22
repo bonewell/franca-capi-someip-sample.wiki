@@ -29,7 +29,7 @@ Download [Boost](https://netcologne.dl.sourceforge.net/project/boost/boost/1.55.
 tar -xvf boost_1_55_0.tar.gz
 cd boost_1_55_0
 ./bootstrap.sh
-./b2 install link=static toolset=qcc cxxflags="-Vgcc_ntox86_64_gpp" target-os=qnxnto --prefix=${QNX_TARGET}/usr
+./b2 install link=static toolset=qcc cxxflags="-Vgcc_ntox86_64_gpp" linkflags="-Vgcc_ntox86_64_gpp" target-os=qnxnto --prefix=${QNX_TARGET}/usr
 ```
 
 # vsomeip
