@@ -1,6 +1,4 @@
-# Tools for generation source code
-
-CommonAPI generator
+# CommonAPI generator
 ```Shell
 sudo apt-get install maven
 git clone https://github.com/GENIVI/capicxx-core-tools.git
@@ -10,7 +8,7 @@ cd org.genivi.commonapi.core.releng
 mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
 ```
 
-CommonAPI-SomeIP generator
+# CommonAPI-SomeIP generator
 ```Shell
 sudo apt-get install maven
 git clone https://github.com/GENIVI/capicxx-someip-tools.git
