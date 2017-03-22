@@ -1,6 +1,3 @@
-# Update QNX SDP 6.6
-In order to update see [Update QNX SDP 6.6](FAQ#2-how-update-qnx-66-sdp)
-
 # Prepare environment
 ```Shell
 source <QNX_SDP>/qnx660-env.sh
