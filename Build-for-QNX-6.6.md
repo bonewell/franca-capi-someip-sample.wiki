@@ -1,3 +1,24 @@
+# Tools for generation C++ source code
+## CommonAPI generator
+```Shell
+sudo apt-get install maven
+git clone https://github.com/GENIVI/capicxx-core-tools.git
+cd capicxx-core-tools
+git checkout -b release/3.1.10 3.1.10.2
+cd org.genivi.commonapi.core.releng
+mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
+```
+## CommonAPI-SomeIP generator
+```Shell
+sudo apt-get install maven
+git clone https://github.com/GENIVI/capicxx-someip-tools.git
+cd capicxx-someip-tools
+git checkout -b release/3.1.10 3.1.10
+cd org.genivi.commonapi.someip.releng
+mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
+```
+
+
 # Prepare environment
 ```Shell
 source <QNX_SDP>/qnx660-env.sh
@@ -25,8 +46,7 @@ make
 make install
 ```
 
-# CommonAPI
-Build of C++ runtime labrary
+# CommonAPI runtime labrary
 ```Shell
 git clone https://github.com/GENIVI/capicxx-core-runtime.git
 cd capicxx-core-runtime
@@ -39,18 +59,7 @@ make
 make install
 ```
 
-Build of tools for generation C++ source code
-```Shell
-sudo apt-get install maven
-git clone https://github.com/GENIVI/capicxx-core-tools.git
-cd capicxx-core-tools
-git checkout -b release/3.1.10 3.1.10.2
-cd org.genivi.commonapi.core.releng
-mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
-```
-
-# CommonAPI-SomeIP
-Build of C++ runtime labrary
+# CommonAPI-SomeIP runtime labrary
 ```Shell
 git clone https://github.com/GENIVI/capicxx-someip-runtime.git
 cd capicxx-someip-runtime
@@ -61,16 +70,6 @@ cd build
 cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x86.cmake -DCMAKE_INSTALL_PREFIX=. ..
 make
 make install
-```
-
-Build of tools for generation C++ source code
-```Shell
-sudo apt-get install maven
-git clone https://github.com/GENIVI/capicxx-someip-tools.git
-cd capicxx-someip-tools
-git checkout -b release/3.1.10 3.1.10
-cd org.genivi.commonapi.someip.releng
-mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
 ```
 
 # Franca IDL
