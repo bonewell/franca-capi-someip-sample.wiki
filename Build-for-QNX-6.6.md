@@ -1,4 +1,4 @@
-# Tools for generation C++ source code
+# Tools for generation source code
 
 CommonAPI generator
 ```Shell
