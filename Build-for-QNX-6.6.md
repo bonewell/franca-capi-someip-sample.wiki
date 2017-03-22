@@ -1,4 +1,5 @@
 # Tools for generation C++ source code
+
 ## CommonAPI generator
 ```Shell
 sudo apt-get install maven
@@ -8,6 +9,7 @@ git checkout -b release/3.1.10 3.1.10.2
 cd org.genivi.commonapi.core.releng
 mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
 ```
+
 ## CommonAPI-SomeIP generator
 ```Shell
 sudo apt-get install maven
@@ -17,7 +19,6 @@ git checkout -b release/3.1.10 3.1.10
 cd org.genivi.commonapi.someip.releng
 mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
 ```
-
 
 # Prepare environment
 ```Shell
