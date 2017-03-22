@@ -1,3 +1,23 @@
+# CommonAPI generator
+```Shell
+sudo apt-get install maven
+git clone https://github.com/GENIVI/capicxx-core-tools.git
+cd capicxx-core-tools
+git checkout -b release/3.1.10 3.1.10.2
+cd org.genivi.commonapi.core.releng
+mvn -Dtarget.id=org.genivi.commonapi.core.target clean verify
+```
+
+# CommonAPI-SomeIP generator
+```Shell
+sudo apt-get install maven
+git clone https://github.com/GENIVI/capicxx-someip-tools.git
+cd capicxx-someip-tools
+git checkout -b release/3.1.10 3.1.10
+cd org.genivi.commonapi.someip.releng
+mvn clean verify -DCOREPATH=</full/path/to>/capicxx-core-tools -Dtarget.id=org.genivi.commonapi.someip.target
+```
+
 # Prepare environment
 ```Shell
 source <QNX_SDP>/qnxsdp-env.sh
@@ -9,7 +29,7 @@ Download [Boost](https://netcologne.dl.sourceforge.net/project/boost/boost/1.55.
 tar -xvf boost_1_55_0.tar.gz
 cd boost_1_55_0
 ./bootstrap.sh
-./b2 install link=static toolset=qcc cxxflags="-Vgcc_ntox86_gpp" target-os=qnxnto --prefix=${QNX_TARGET}/usr
+./b2 install link=static toolset=qcc cxxflags="-Vgcc_ntox86_64_gpp" target-os=qnxnto --prefix=${QNX_TARGET}/usr
 ```
 
 # vsomeip
