@@ -28,6 +28,7 @@ Download [Boost](https://netcologne.dl.sourceforge.net/project/boost/boost/1.55.
 ```Shell
 tar -xvf boost_1_55_0.tar.gz
 cd boost_1_55_0
+patch -p1 < <path_franca-capi-someip-sample>/boost-1_55.patch
 ./bootstrap.sh
 ./b2 install link=static toolset=qcc cxxflags="-Vgcc_ntox86_64" target-os=qnxnto --prefix=${QNX_TARGET}/usr
 ```
