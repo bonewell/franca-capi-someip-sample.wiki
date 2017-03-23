@@ -96,7 +96,3 @@ You might look at simple scripts for a better understanding:
 In order to build and run [sample](https://github.com/bonewell/franca-capi-someip-sample) see [README.md](https://github.com/bonewell/franca-capi-someip-sample/blob/master/README.md)
 
 I hope this article is useful and understandable :)
-
-# Next steps
-* [Build for QNX 6.6](Build-for-QNX-6.6)
-* [FAQ](FAQ)
