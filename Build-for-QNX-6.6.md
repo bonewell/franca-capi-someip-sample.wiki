@@ -45,7 +45,7 @@ make
 make install
 ```
 
-# CommonAPI runtime labrary
+# CommonAPI runtime library
 ```Shell
 git clone https://github.com/GENIVI/capicxx-core-runtime.git
 cd capicxx-core-runtime
@@ -58,7 +58,7 @@ make
 make install
 ```
 
-# CommonAPI-SomeIP runtime labrary
+# CommonAPI-SomeIP runtime library
 ```Shell
 git clone https://github.com/GENIVI/capicxx-someip-runtime.git
 cd capicxx-someip-runtime
