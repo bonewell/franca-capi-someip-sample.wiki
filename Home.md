@@ -1,4 +1,6 @@
 This Wiki is brief description how to use Franca IDL, CommonAPI, SOME/IP and TCP technologies to develop your application.
+# Java 8
+In order to build generators and use them you need Java 1.8 (see [FAQ](wiki/FAQ))
 
 # Franca IDL
 Franca Interface Definition Language (Franca IDL) is a formally defined, text-based interface description language.
