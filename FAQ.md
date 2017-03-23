@@ -1,3 +1,8 @@
+# Hot to install Open Java 8 on Ubuntu 15.10
+```Shell
+sudo apt install openjdk-8-jdk
+```
+
 # How to install Oracle Java 8
 ```Shell
 sudo add-apt-repository ppa:webupd8team/java -y
