@@ -70,9 +70,3 @@ cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_6.6.0_linux_x8
 make
 make install
 ```
-
-# Franca IDL
-You don't need anything for this :)
-
-# Next steps
-* [FAQ](FAQ)
