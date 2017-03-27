@@ -37,7 +37,7 @@ patch -p1 < <path_franca-capi-someip-sample>/boost-1_55-qnx700.patch
 ```Shell
 git clone https://github.com/bonewell/vsomeip.git
 cd vsomeip
-git checkout -b release/qnx660/2.5.2
+git checkout release/qnx660/2.5.2
 mkdir build
 cd build
 cmake -DCMAKE_TOOLCHAIN_FILE=<path_franca-capi-someip-sample>/qnx_7.0.0_linux_x86_64.cmake -DCMAKE_INSTALL_PREFIX=. ..
