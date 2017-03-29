@@ -1,4 +1,14 @@
-# Hot to install Open Java 8 on Ubuntu 15.10
+# Hot to install Open Java 8
+## on Ubunut 14.04 
+```Shell
+sudo add-apt-repository ppa:openjdk-r/ppa
+sudo apt-get update
+sudo apt-get install openjdk-8-jdk
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
+```
+
+## on Ubuntu 15.10
 ```Shell
 sudo apt install openjdk-8-jdk
 ```
