@@ -1,4 +1,12 @@
-# Hot to install Open Java 8
+# Install Maven 3.3 on Ubuntu 14.04
+```Shell
+sudo apt-get purge maven maven2 maven3
+sudo add-apt-repository ppa:andrei-pozolotin/maven3
+sudo apt-get update
+sudo apt-get install maven3
+```
+
+# Install Open Java 8
 ## on Ubunut 14.04 
 ```Shell
 sudo add-apt-repository ppa:openjdk-r/ppa
@@ -13,7 +21,7 @@ sudo update-alternatives --config javac
 sudo apt install openjdk-8-jdk
 ```
 
-# How to install Oracle Java 8
+# Install Oracle Java 8
 ```Shell
 sudo add-apt-repository ppa:webupd8team/java -y
 sudo apt-get update
@@ -29,7 +37,7 @@ Check it
 java -version
 ```
 
-# How to update QNX SDP 6.6
+# Update QNX SDP 6.6
 Download (You need to register to the QNX community portal):
 * [GCC 4.9](http://community.qnx.com/sf/frs/do/downloadFile/projects.toolchain/frs.gcc.gcc_4_9/frs122422?dl=1)
 * [Binutils 2.25](http://community.qnx.com/sf/frs/do/downloadFile/projects.toolchain/frs.binutils.binutils_2_25/frs121612?dl=1)
