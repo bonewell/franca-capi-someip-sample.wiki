@@ -8,7 +8,7 @@ sudo apt install libboost-all-dev
 ```
 Install on Ubuntu 14.04
 ```Shell
-sudo apt-get install libboost-system1.55-dev libboost-thread1.55-dev libboost-log1.55-dev
+sudo apt-get install libboost1.55-dev libboost-system1.55-dev libboost-thread1.55-dev libboost-log1.55-dev
 ```
 
 # vsomeip
